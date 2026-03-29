@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 25% 96%;
+    --foreground: 20 30% 12%;
+
+    --card: 35 30% 94%;
+    --card-foreground: 20 30% 12%;
+
+    --popover: 30 25% 96%;
+    --popover-foreground: 20 30% 12%;
+
+    --primary: 15 65% 38%;
+    --primary-foreground: 40 40% 95%;
+
+    --secondary: 38 55% 72%;
+    --secondary-foreground: 20 30% 12%;
+
+    --muted: 30 15% 88%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 145 35% 32%;
+    --accent-foreground: 40 40% 95%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 20% 82%;
+    --input: 30 20% 82%;
+    --ring: 15 65% 38%;
+
+    --radius: 0.75rem;
+
+    --tribal-terracotta: 15 65% 38%;
+    --tribal-ochre: 38 75% 55%;
+    --tribal-forest: 145 35% 32%;
+    --tribal-earth: 25 35% 25%;
+    --tribal-sand: 38 35% 85%;
+    --tribal-cream: 40 40% 95%;
+    --tribal-rust: 8 55% 45%;
+    --tribal-gold: 42 80% 50%;
+
+    --sidebar-background: 25 35% 20%;
+    --sidebar-foreground: 40 40% 95%;
+    --sidebar-primary: 15 65% 38%;
+    --sidebar-primary-foreground: 40 40% 95%;
+    --sidebar-accent: 25 30% 28%;
+    --sidebar-accent-foreground: 40 40% 95%;
+    --sidebar-border: 25 25% 30%;
+    --sidebar-ring: 15 65% 38%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .tribal-gradient {
+    background: linear-gradient(135deg, hsl(var(--tribal-terracotta)), hsl(var(--tribal-ochre)));
+  }
+  .tribal-gradient-dark {
+    background: linear-gradient(135deg, hsl(var(--tribal-earth)), hsl(var(--tribal-terracotta)));
+  }
+  .tribal-gradient-forest {
+    background: linear-gradient(135deg, hsl(var(--tribal-forest)), hsl(var(--tribal-earth)));
+  }
+  .tribal-text-gradient {
+    background: linear-gradient(135deg, hsl(var(--tribal-terracotta)), hsl(var(--tribal-ochre)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .warli-border {
+    border: 3px solid hsl(var(--tribal-terracotta));
+    border-image: repeating-linear-gradient(
+      90deg,
+      hsl(var(--tribal-terracotta)) 0px,
+      hsl(var(--tribal-terracotta)) 8px,
+      transparent 8px,
+      transparent 12px
+    ) 3;
+  }
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--tribal-sand));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--tribal-terracotta));
+  border-radius: 4px;
+}
