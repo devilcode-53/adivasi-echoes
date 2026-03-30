@@ -65,14 +65,14 @@ const VirtualTour = () => (
     {/* Embedded video */}
     <div className="mb-16">
       <h3 className="font-display text-2xl font-bold text-center mb-6">🎬 Watch: Life in a Tribal Village</h3>
-      <div className="max-w-3xl mx-auto aspect-video rounded-xl overflow-hidden shadow-lg">
-        <iframe
-          src="https://www.youtube.com/embed/L3P-r8w_jQA"
-          title="Tribal Village Life"
-          className="w-full h-full"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-        />
+      <div className="max-w-3xl mx-auto aspect-video rounded-xl overflow-hidden shadow-lg bg-black">
+        <video
+          src="https://files.catbox.moe/olo0hk.mp4"
+          controls
+          className="w-full h-full object-contain"
+        >
+          Your browser does not support the video tag.
+        </video>
       </div>
     </div>
 
